@@ -1,4 +1,4 @@
-const apiKey = "DEMOKEY";
+const apiKey = import.meta.env.VITE_NASA_API_KEY;
 const url = `https://science.nasa.gov/wp-json/wp/v2/apod-basic/?api_key=${apiKey}`;
 
 fetch(url)

@@ -1,0 +1,54 @@
+body {
+  background-color: #010101;
+  color: #fff;
+}
+
+div {
+  background: #010101;
+  padding: 20px;
+  width: 400px;
+}
+
+h1 {
+  color: #9d83f1;
+  text-align: center;
+}
+
+ol {
+  text-align: left;
+  justify-content: left;
+  padding: 8px;
+}
+
+
+form {
+  display: flex;
+  gap: 8px;
+  margin-top: 1rem;
+}
+
+input {
+  flex: 1;
+  padding: 8px;
+  background: #2d2c2c;
+  color: #fff;
+}
+
+button {
+  display: flex;
+  padding: 8px 10px;
+  background: #646cff;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.button-group {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  margin-top: 8px;
+}
