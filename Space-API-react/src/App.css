@@ -1,0 +1,35 @@
+#root {
+  font-family: 'Roboto';
+  padding: 20px;
+  font-size: 20px;
+  min-height: 100vh;
+  color: #FFFFFF;
+  text-align: center;
+  background-image: url("https://www.nasa.gov/wp-content/uploads/2023/01/webb-tarantula-neb.png?resize=2000,1561");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.apod-card {
+  background-color: #0808085b;
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 800px;
+  margin: 20px auto;
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.apod-card img {
+  max-width: 500px;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.apod-card div {
+  text-align: justify;
+  font-size: 16px;
+  line-height: 1.6;
+}
