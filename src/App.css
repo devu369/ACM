@@ -1,0 +1,44 @@
+
+.App {
+  min-height: 100vh;
+  background-image: url('https://i0.wp.com/picjumbo.com/wp-content/uploads/serene-mountain-lake-after-sunset-reflection-background-free-image.jpeg?w=2210&quality=70');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  align-items: center;
+  justify-content: center;
+  padding:150px;
+  box-sizing: border-box;
+  font-family: 'Roboto';
+  font-size: 30px;
+  color: white;
+  line-height: 1.75;
+}
+
+.weather-card {
+  background-color: #0808085b;
+  color: #ffffff;
+  padding: 10px;
+  text-align: justify;
+  border-radius: 8px;
+  max-width: 500px;
+  margin-left: 0;
+  font-size: 20px;
+  align-items: left;
+}
+
+
+/*.Weather-card {
+  border-radius: 10px;
+  background-color: #0808085b;
+  padding: 20px;
+  padding-left: 6rem;
+  text-align: center;
+  width: 300px;
+  margin-left: 80px;
+  font-family: 'Roboto';
+  font-size: 25px;
+  backdrop-filter: blur(8px);
+  line-height: 10;
+}*/
