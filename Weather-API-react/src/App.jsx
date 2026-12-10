@@ -21,7 +21,7 @@ const getBackgroundImage = (weathermain) => {
 function App() {
   const [data, setData] = useState(null)
   const [input, setInput] = useState('')
-  const [city, setCity] = useState('London')
+  const [city, setCity] = useState('')
 
 
   useEffect(() => {
@@ -52,9 +52,6 @@ function App() {
     <div className="App"
       style={{ 
         backgroundImage: getBackgroundImage(data?.weather?.[0]?.main),
-        backgroundSize: 'cover',
-        backgroundPosition: 'center',
-        minHeight: '100vh'
       }}>
       <h1>Weather API</h1>
       <p>Current Weather</p>
@@ -82,13 +79,8 @@ function App() {
           <p>Maximum Temperature: {data.main.temp_max} °C</p>
           <p>Feels Like: {data.main.feels_like} °C</p>
           <p>Cloudiness: {data.clouds.all} %</p>
-          <p>Sunrise: {new Date(data.sys.sunrise * 1000).toLocaleTimeString()}</p>
-          <p>Sunset:{" "}
-  {new Date((Number(data.sys.sunset) + Number(data.timezone)) * 1000).toLocaleTimeString(
-    "en-US",
-    { timeZone: "UTC" }
-  )}
-</p>
+          <p>Sunrise: {" "}{new Date((Number(data.sys.sunrise) + Number(data.timezone)) * 1000).toLocaleTimeString("en-US",{ timeZone: "UTC" })}</p>
+          <p>Sunset:{" "}{new Date((Number(data.sys.sunset) + Number(data.timezone)) * 1000).toLocaleTimeString("en-US",{ timeZone: "UTC" })}</p>
 
         </section>
       )}
